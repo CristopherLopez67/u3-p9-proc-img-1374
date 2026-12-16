@@ -37,3 +37,5 @@ Nivel: Cero a principiante · Semestre: Tercero · Especialidad: Inteligencia Ar
 ![alt text](image-15.png)
 ## 14-fusion
 ![alt text](image-16.png)
+## terminal 
+![alt text](image-17.png)
